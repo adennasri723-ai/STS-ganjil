@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Program Kehadiran Siswa</title>
+</head>
+<body>  
+  <script>
+    // Minta input jumlah siswa
+    let jumlah = prompt("Masukkan jumlah siswa dalam kelas:");
+
+    // Ubah ke integer
+    jumlah = parseInt(jumlah);
+
+    // Daftar siswa yang tidak hadir
+    const tidakHadir = [3, 7, 12, 18];
+
+    // String untuk ditampilkan sekaligus di alert
+    let hasil = "";
+
+    for (let i = 1; i <= jumlah; i++) {
+      if (tidakHadir.includes(i)) {
+        console.log("Siswa ke-" + i + " TIDAK HADIR.");
+        hasil += "Siswa ke-" + i + " TIDAK HADIR.\n";
+      } else {
+        console.log("Siswa ke-" + i + " hadir.");
+        hasil += "Siswa ke-" + i + " hadir.\n";
+      }
+    }
+
+    // Tampilkan semua hasil dalam 1 alert
+    alert(hasil);
+  </script>
+</body>
+</html>0
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>HTML</title>
+  
+  <!-- HTML -->
+  
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <h1>logika perbandingan </h1>
+  
+    <div id="hasil"></div>
+  
+  <script>
+  const hasil = document.getElementById('hasil')
+  
+    // lebih besar >
+       // document.getElementById('hasil').append('7 > 5 = ',7 > 5)//true
+    
+    // lebih kecil <
+       // document.getElementById('hasil').append('7 < 9',7 < 9)// true
+    
+   // lebih besar atau sama dengan >=
+//hasil.append(7 >= 7)// true
+//hasil.append(7 >= 8)// false
+
+//lebih kecil atau sama dengan <=
+   //hasil.append(7 <= 8)true
+   
+   const nilai = 70
+   
+   if (nilai >= 65) {
+     hasil.append('hore kamu lulus')
+  }  else if (nilai < 64) {
+    hasil.append('waduh tidak lulus')
+  }
+    
+  
+    //alert
+    
+  </script>
+  
+  <!-- Project -->
+  <script src="main.js"></script>
+</body>
+</html>
